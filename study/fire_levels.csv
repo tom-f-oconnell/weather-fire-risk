@@ -1,0 +1,58 @@
+forest,date,before,level,until,source
+Angeles,2018-06-29,,very high,,https://www.foxla.com/news/forest-fire-danger-raised-to-very-high
+Angeles,2019-10-18,very high,extreme,2019-12-02,https://www.nbclosangeles.com/news/fire-danger-level-increased/1954301/
+Angeles,2019-12-02,extreme,very high,,https://mynewsla.com/weather/2019/12/02/fire-danger-lowered-in-angeles-national-forest/
+Angeles,2021-06-16,,very high,2021-07-14,https://www.nbclosangeles.com/news/local/fire-danger-level-raised-to-very-high-in-angeles-national-forest/2618646/
+Angeles,2021-07-14,very high,extreme,2021-10-27,https://www.foxla.com/news/angeles-national-forest-fire-danger-elevated-to-extreme
+Angeles,2021-10-27,extreme,very high,2021-12-24,https://www.cbsnews.com/losangeles/news/angeles-national-forest-fire-danger/
+Angeles,2021-12-24,very high,high,,https://www.hometownstation.com/santa-clarita-news/public-safety-2/angeles-national-forest-wildfire-threat-decreases-over-holiday-weekend-2-400601
+Angeles,2022-08-19,high,very high,,https://altadenatowncouncil.org/2022/08/fire-danger-level-elevated-to-very-high-in-the-mountains-surrounding-la-county-noaa-weather-radios-reserve-yours-today/
+Angeles,2024-06-12,,moderate,,https://www.hometownstation.com/santa-clarita-news/scv-emergency/santa-clarita-fire/fire-risk-upgraded-to-moderate-in-angeles-national-forest-510911
+Angeles,2024-09-13,,extreme,,https://www.wrightwoodcalif.com/forum/index.php?topic=26031.0
+Angeles,2025-01-09,,critical,2025-01-31,https://www.fs.usda.gov/r05/angeles/newsroom/releases/fire-danger-increases-critical-angeles-national-forest
+Angeles,2025-03-14,,very high,2025-08-28,https://www.fs.usda.gov/r05/angeles/alerts/fire-danger-downgrade-very-high-angeles-national-forest
+Angeles,2025-08-28,,extreme,2025-10-16,https://www.fs.usda.gov/r05/angeles/alerts/forest-order-no-05-01-25-15-fire-restrictions-extreme
+Angeles,2025-10-16,,very high,2025-12-08,https://vanfbigpines.org/fire-danger-very-high-in-angeles-national-forest/
+Angeles,2025-12-08,very high,high,2026-01-23,https://www.fs.usda.gov/r05/angeles/alerts/fire-danger-level-downgraded-high
+Angeles,2026-01-23,,moderate,2026-06-12,https://vanfbigpines.org/
+Angeles,2026-06-12,,high,2026-07-24,https://www.fs.usda.gov/r05/angeles/newsroom/releases/fire-danger-level-elevated-angeles-national-forest
+Angeles,2026-07-24,high,very high,2026-11-11,https://www.fs.usda.gov/r05/angeles/alerts/fire-danger-level-elevated-very-high
+Angeles,2026-11-11,,high,,https://vanfbigpines.org/
+Bitterroot,2021-09-20,high,moderate,,https://www.kpax.com/news/firewatch/fire-danger-lowered-to-moderate-on-bitterroot-nf
+Bitterroot,2022-07-25,,very high,,https://inciweb.wildfire.gov/node/309642
+Bitterroot,2024-06-11,low,moderate,2024-07-10,https://www.montanarightnow.com/missoula/fire-danger-set-to-increase-in-bitterroot-national-forest/article_70c6b914-277e-11ef-8584-1bca0d7bbf32.html
+Bitterroot,2024-07-10,,high,2024-07-12,https://www.kpax.com/news/firewatch/bitterroot-national-forest-moves-to-high-fire-danger
+Bitterroot,2024-07-12,,very high,2024-07-19,https://www.kpax.com/news/firewatch/bitterroot-national-forest-moves-to-very-high-fire-danger
+Bitterroot,2024-07-19,very high,extreme,2024-08-09,https://nbcmontana.com/news/local/bitterroot-national-forest-moves-to-extreme-fire-danger
+Bitterroot,2024-08-09,extreme,very high,2024-08-15,https://www.kpax.com/news/firewatch/bitterroot-national-forest-eases-fire-dangers-lifts-restrictions
+Bitterroot,2024-08-15,very high,high,,https://www.kpax.com/news/firewatch/bitterroot-national-forest-moving-to-high-fire-danger
+Bitterroot,2025-06-11,moderate,high,2025-06-23,https://www.fs.usda.gov/r01/bitterroot/newsroom/releases/bitterroot-nf-moving-high-fire-danger-0
+Bitterroot,2025-06-23,high,moderate,,https://www.kpax.com/news/firewatch/bitterroot-national-forest-fire-danger-level-dropped-to-moderate
+Bitterroot,2026-07-30,high,very high,2026-08-07,https://nbcmontana.com/weather/wildfires/bitterroot-national-forest-raises-fire-danger-level-to-very-high
+Bitterroot,2026-08-07,,extreme,,https://newspub.live/west/montana/extreme-fire-danger-prompts-restrictions-in-the-bitterroot-national-forest/
+Lolo,2023-08-07,very high,high,,https://www.kpax.com/news/firewatch/fire-danger-lowered-to-high-in-missoula-county
+Lolo,2024-05-14,,moderate,,https://www.kpax.com/news/firewatch/lolo-national-forest-hikes-fire-danger-to-moderate
+Lolo,2024-07-12,,very high,2024-08-05,https://www.kpax.com/news/firewatch/lolo-national-forest-raises-fire-danger-level-to-very-high
+Lolo,2024-08-05,,high,2024-08-12,https://www.kpax.com/news/firewatch/fire-danger-level-lowered-to-high-in-missoula-county
+Lolo,2024-08-12,,moderate,,https://www.kpax.com/news/firewatch/lolo-national-forest-lowering-fire-danger-to-moderate
+Lolo,2025-05-29,,moderate,2025-06-03,https://www.kpax.com/news/firewatch/lolo-national-forest-raises-fire-danger-raised-to-moderate
+Lolo,2025-06-03,,high,,https://nbcmontana.com/weather/wildfires/fire-danger-moves-to-high-in-lolo-national-forest
+Lolo,2025-08-11,,moderate,,https://www.kpax.com/news/firewatch/lolo-national-forest-lowers-fire-danger-level-to-moderate
+Teton,2017-07-06,,moderate,,https://www.nps.gov/grte/learn/news/fire-danger-elevated-to-moderate.htm
+Teton,2018-08-30,very high,high,2018-09-17,https://www.nps.gov/grte/learn/news/fire-danger-decreased-to-high.htm
+Teton,2018-09-17,,very high,,https://www.nps.gov/grte/learn/news/fire-danger-has-increased-to-very-high-exceptionally-dry-conditions-exist.htm
+Teton,2019-07-01,,moderate,,https://www.nps.gov/grte/learn/news/fire-danger-increased-to-moderate.htm
+Teton,2020-07-15,,high,2020-08-18,https://www.nps.gov/grte/learn/news/fire-danger-has-increased-to-high-july-2020.htm
+Teton,2020-08-18,,very high,,https://www.nps.gov/grte/learn/news/fire-danger-increases-to-very-high.htm
+Teton,2021-06-23,,very high,,https://www.nps.gov/grte/learn/news/fire-danger-has-increased-to-very-high-06-23-2021.htm
+Teton,2021-08-26,,moderate,2021-09-08,https://www.nps.gov/grte/learn/news/teton-interagency-fire-danger-lowered-to-moderate.htm
+Teton,2021-09-08,,high,,https://www.nps.gov/grte/learn/news/fire-danger-increases-to-high-for-teton-interagency-area.htm
+Teton,2024-07-09,,high,,https://nps.gov/grte/learn/news/fire-danger-increased-to-high.htm
+Teton,2024-10-03,,very high,,https://home.nps.gov/grte/learn/news/fire-danger-increased-to-very-high.htm
+Teton,2025-07-30,,very high,,https://www.nps.gov/grte/learn/news/fire-danger-elevated-to-very-high.htm
+Willamette,2023-06-07,low,moderate,,https://ktvz.com/news/oregon-northwest/2023/06/08/willamette-siuslaw-national-forests-move-to-moderate-fire-danger/
+Willamette,2023-07-14,high,very high,,https://kval.com/news/local/willamette-national-forest-heightens-fire-danger-level-imposes-new-restrictions-amidst-dry-conditions
+Willamette,2024-07-09,,high,,https://www.kezi.com/news/fire-danger-increased-in-western-oregon-forests-as-heat-wave-continues/article_946a6b42-3e38-11ef-ba29-1b5c9bc4333c.html
+Siuslaw,2023-06-07,low,moderate,2023-06-29,https://ktvz.com/news/oregon-northwest/2023/06/08/willamette-siuslaw-national-forests-move-to-moderate-fire-danger/
+Siuslaw,2023-06-29,moderate,high,2023-07-31,https://www.klcc.org/disasters-accidents/2023-06-29/fire-danger-moves-from-moderate-to-high-in-nearby-national-forests
+Siuslaw,2023-07-31,high,very high,,https://philomathnews.com/siuslaw-national-forest-declares-very-high-fire-danger/

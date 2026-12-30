@@ -1,0 +1,24 @@
+[project]
+name = "weather-fire-risk"
+version = "0.1.0"
+description = "Whether fire danger says no to doing something outdoors today, for any place or route in the United States. Standard library only."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+study = ["numpy>=2"]
+
+[project.scripts]
+fire-risk = "fire_risk:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["fire_risk"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
